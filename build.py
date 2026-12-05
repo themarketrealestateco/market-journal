@@ -135,6 +135,7 @@ def page(title, desc, path, body, ld=None, og_type="website"):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{BASE}/assets/style.css">
+<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
 {ld_json}
 <script data-goatcounter="https://marketjournal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head><body>
@@ -154,7 +155,14 @@ Office: (225) 953-8889</p>
 </body></html>"""
 
 
-CTA = """<div class="cta"><h3>Questions about buying, selling, or joining the team?</h3>
+FAV = """<div style="margin:36px 0 -16px;text-align:center">
+<p>Want to see more from The Market Journal on Google?</p>
+<div google-favorites-btn data-label="source" data-lang="en" style="display:flex;justify-content:center"></div>
+<p class="meta"><a href="https://www.google.com/preferences/favorites?q=marketjournalrealestate.com" rel="noopener" target="_blank">Add The Market Journal as a favorite on Google</a></p>
+</div>
+"""
+
+CTA = FAV + """<div class="cta"><h3>Questions about buying, selling, or joining the team?</h3>
 <p>Call or text Steven Smith: (225) 413-3376</p>
 <p class="dim">The Market Real Estate Co. office: (225) 953-8889</p>
 </div>"""
