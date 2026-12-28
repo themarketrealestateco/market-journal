@@ -1,6 +1,7 @@
 ---
 title: How Much Are Closing Costs for Buyers, and Who Pays Them?
 date: 2026-11-22
+updated: 2026-12-28
 category: Buyers & Sellers
 summary: Buyers usually pay 2% to 5% of the purchase price in closing costs. Here is what is in that number and how to plan for it.
 ---
@@ -22,6 +23,19 @@ Common categories include:
 
 Some items, such as the inspection or appraisal, are often paid before closing day, but they still count toward what it costs to buy.
 
+## What is the difference between closing costs and cash to close?
+
+Closing costs are the fees and prepaid items. Cash to close is what you still have to bring to the closing table. It includes your down payment and closing costs, minus your earnest money and any credits.
+
+Here is a made-up example on a $300,000 home:
+
+- Down payment (10%): $30,000
+- Closing costs (3%): $9,000
+- Earnest money already paid: minus $3,000
+- **Cash to close: $36,000**
+
+Your total here is still $39,000, because you paid $3,000 of it earlier. To plan the biggest piece, see [how much down payment you need](/posts/how-much-down-payment-do-you-need-to-buy-a-house/).
+
 ## How do I find out my actual number?
 
 Do not rely on a rule of thumb for your final budget. Zillow advises that the best way to estimate your costs is to review the Loan Estimate your lender provides. It lists the expected fees for your specific loan.
@@ -42,6 +56,8 @@ Zillow lists these limits, which can vary and should be confirmed with your lend
 - **USDA loans:** up to 6% of the sale price.
 
 In Zillow's 2025 Consumer Housing Trends Report, buyers said sellers agreed to pay some (23%) or all (44%) of their closing costs. Every deal is different, and what is realistic depends on your market and the competing offers.
+
+Selling instead of buying? See [what it costs to sell a house](/posts/how-much-does-it-cost-to-sell-a-house/).
 
 ## How can I lower what I pay?
 
